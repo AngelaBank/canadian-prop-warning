@@ -1,2 +1,3 @@
-# canadian-prop-warning
-Canadian Consumer Alert edition — bilingual warning about reported non-delivery and alleged fraud involving OfficialProps.ca
+# OfficialProps.ca
+
+Site bilingue d’avertissement / Bilingual warning site about reported non-delivery and alleged fraud involving OfficialProps.ca.
